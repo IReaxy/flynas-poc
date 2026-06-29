@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlyNas — Sign In</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: #c8102e;
+      padding: 14px 30px;
+      display: flex;
+      align-items: center;
+    }
+    header h1 {
+      color: white;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+      padding: 40px;
+      width: 100%;
+      max-width: 420px;
+    }
+    .card h2 {
+      font-size: 20px;
+      color: #1a1a1a;
+      margin-bottom: 6px;
+    }
+    .card p {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 28px;
+    }
+    .alert {
+      background: #fff3cd;
+      border: 1px solid #ffc107;
+      border-radius: 6px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: #856404;
+      margin-bottom: 24px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      color: #444;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+    input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+      margin-bottom: 18px;
+      outline: none;
+      transition: border 0.2s;
+    }
+    input:focus { border-color: #c8102e; }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #c8102e;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #a50d25; }
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 12px;
+      color: #aaa;
+    }
+
+    /* PoC Banner */
+    .poc-banner {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: #ff0000;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      font-size: 14px;
+      font-weight: bold;
+      z-index: 9999;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PoC Banner — يتحذف من التقرير النهائي -->
+  <div class="poc-banner">
+    ⚠️ SECURITY POC — Open Redirect Demonstration — This page is attacker-controlled
+  </div>
+
+  <div style="height:40px"></div>
+
+  <header>
+    <h1>flynas</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Sign in to your account</h2>
+      <p>Please sign in to continue your booking.</p>
+
+      <div class="alert">
+        Your session has expired. Please sign in again to complete your booking.
+      </div>
+
+      <label>Email address</label>
+      <input type="email" placeholder="example@email.com">
+
+      <label>Password</label>
+      <input type="password" placeholder="••••••••">
+
+      <button>Sign In</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 flynas. All rights reserved.
+  </footer>
+
+</body>
+</html>
